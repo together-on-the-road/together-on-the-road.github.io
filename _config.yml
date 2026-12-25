@@ -1,0 +1,7 @@
+title: Together On The Road
+description: Mobile applications published by Together On The Road.
+theme: jekyll-theme-primer
+include:
+  - app-ads.txt
+exclude:
+  - README.md
